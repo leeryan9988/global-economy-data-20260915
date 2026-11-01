@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-09-16T16:11:33.383Z",
+  "generatedAt": "2026-11-01T09:16:36.130Z",
   "source": "World Bank",
-  "sourceUpdatedAt": "2026-07-13",
+  "sourceUpdatedAt": "2026-10-08",
   "countryOverviews": [
     {
       "countryCode": "CN",
@@ -26,7 +26,7 @@
         },
         {
           "indicatorId": "inflation",
-          "value": "0.0595646916565403",
+          "value": "0.0595646916565402",
           "year": 2025,
           "unit": "percent"
         },
@@ -108,7 +108,7 @@
         },
         {
           "indicatorId": "inflation",
-          "value": "3.17253034260248",
+          "value": "3.17253034260247",
           "year": 2025,
           "unit": "percent"
         },
@@ -231,7 +231,7 @@
         },
         {
           "indicatorId": "inflation",
-          "value": "3.88306881626",
+          "value": "3.88306881625999",
           "year": 2025,
           "unit": "percent"
         },
@@ -272,7 +272,7 @@
         },
         {
           "indicatorId": "inflation",
-          "value": "0.943770212469976",
+          "value": "0.943824761520197",
           "year": 2025,
           "unit": "percent"
         },
