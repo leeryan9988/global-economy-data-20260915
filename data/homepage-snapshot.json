@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T19:17:46.704Z",
+  "generatedAt": "2027-01-01T09:48:07.630Z",
   "source": "World Bank",
-  "sourceUpdatedAt": "2026-11-11",
+  "sourceUpdatedAt": "2026-12-16",
   "countryOverviews": [
     {
       "countryCode": "CN",
@@ -131,19 +131,19 @@
       "indicators": [
         {
           "indicatorId": "gdp",
-          "value": "5050922925047.05",
+          "value": "5118495916654.89",
           "year": 2025,
           "unit": "USD"
         },
         {
           "indicatorId": "gdp-per-capita",
-          "value": "60496.4350820414",
+          "value": "61283.111169914",
           "year": 2025,
           "unit": "USD/person"
         },
         {
           "indicatorId": "population",
-          "value": "83491249",
+          "value": "83522129",
           "year": 2025,
           "unit": "people"
         },
@@ -172,13 +172,13 @@
       "indicators": [
         {
           "indicatorId": "gdp",
-          "value": "3956067115771.63",
+          "value": "3908963178796.46",
           "year": 2025,
           "unit": "USD"
         },
         {
           "indicatorId": "gdp-per-capita",
-          "value": "2702.47987141553",
+          "value": "2670.30209540351",
           "year": 2025,
           "unit": "USD/person"
         },
@@ -213,19 +213,19 @@
       "indicators": [
         {
           "indicatorId": "gdp",
-          "value": "4002587541846.01",
+          "value": "4008819486936.78",
           "year": 2025,
           "unit": "USD"
         },
         {
           "indicatorId": "gdp-per-capita",
-          "value": "57601.9621201954",
+          "value": "57679.1960941668",
           "year": 2025,
           "unit": "USD/person"
         },
         {
           "indicatorId": "population",
-          "value": "69487000",
+          "value": "69502000",
           "year": 2025,
           "unit": "people"
         },
@@ -254,19 +254,19 @@
       "indicators": [
         {
           "indicatorId": "gdp",
-          "value": "3366315927447.33",
+          "value": "3379842729586.78",
           "year": 2025,
           "unit": "USD"
         },
         {
           "indicatorId": "gdp-per-capita",
-          "value": "48985.7307807924",
+          "value": "48985.0347318866",
           "year": 2025,
           "unit": "USD/person"
         },
         {
           "indicatorId": "population",
-          "value": "68720337",
+          "value": "68997455",
           "year": 2025,
           "unit": "people"
         },
@@ -295,13 +295,13 @@
       "indicators": [
         {
           "indicatorId": "gdp",
-          "value": "1872374961553.15",
+          "value": "1881747723984.24",
           "year": 2025,
           "unit": "USD"
         },
         {
           "indicatorId": "gdp-per-capita",
-          "value": "36226.9663637512",
+          "value": "36408.3118507925",
           "year": 2025,
           "unit": "USD/person"
         },
@@ -345,7 +345,7 @@
     },
     {
       "countryCode": "DE",
-      "value": "5050922925047.05",
+      "value": "5118495916654.89",
       "year": 2025
     },
     {
@@ -355,22 +355,22 @@
     },
     {
       "countryCode": "GB",
-      "value": "4002587541846.01",
+      "value": "4008819486936.78",
       "year": 2025
     },
     {
       "countryCode": "IN",
-      "value": "3956067115771.63",
+      "value": "3908963178796.46",
       "year": 2025
     },
     {
       "countryCode": "FR",
-      "value": "3366315927447.33",
+      "value": "3379842729586.78",
       "year": 2025
     },
     {
       "countryCode": "KR",
-      "value": "1872374961553.15",
+      "value": "1881747723984.24",
       "year": 2025
     }
   ]
